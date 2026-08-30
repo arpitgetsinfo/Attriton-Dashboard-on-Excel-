@@ -2,11 +2,11 @@ This Employee Attrition Analysis Dashboard provides an interactive overview of w
 
 Key insights displayed include:
 
-Total Employees: no of employees under analysis
-Total Attrition: no of employees left
-Active Employees: no of employees
-Attrition Rate: in %
-Average Employee Age: Avg age of employee from the population
+Total Employees: 1,470
+Total Attrition: 237 employees
+Active Employees: 1,233
+Attrition Rate: 16.12%
+Average Employee Age: 37 years
 
 The dashboard analyzes attrition across multiple dimensions, including:
 
