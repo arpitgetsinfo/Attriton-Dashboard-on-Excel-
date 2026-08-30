@@ -2,9 +2,9 @@ This Employee Attrition Analysis Dashboard provides an interactive overview of w
 
 Key insights displayed include:
 
-Total Employees: 1,470
-Total Attrition: 237 employees
-Active Employees: 1,233
+-Total Employees: Total Population
+-Total Attrition: Number of employees left
+Active Employees: Number of active employees
 Attrition Rate: 16.12%
 Average Employee Age: 37 years
 
